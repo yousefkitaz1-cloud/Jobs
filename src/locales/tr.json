@@ -1,0 +1,98 @@
+{
+  "navbar": {
+    "home": "Ana Sayfa",
+    "savedJobs": "Kayıtlı İşler",
+    "login": "Giriş Yap",
+    "profile": "Profil"
+  },
+  "home": {
+    "title": "JobLinker ile Hayalindeki İşi Bul",
+    "subtitle": "LinkedIn, Indeed ve daha fazlasından binlerce iş ilanını tek bir yerden ara.",
+    "jobTitle": "İş Unvanı",
+    "jobTitlePlaceholder": "örn. Frontend Geliştirici",
+    "location": "Konum",
+    "searchButton": "İş Ara",
+    "popularSearches": "Popüler aramalar:",
+    "allLocations": "Tüm Konumlar",
+    "stats": {
+      "jobs": "İş İlanı",
+      "companies": "Şirket",
+      "platforms": "İş Platformu"
+    }
+  },
+  "search": {
+    "resultsFor": "Arama Sonuçları:",
+    "jobsFound": "iş bulundu",
+    "noResults": "Sonuç bulunamadı:",
+    "backToSearch": "Aramaya Dön",
+    "salaryNotSpecified": "Maaş belirtilmemiş"
+  },
+  "jobDetail": {
+    "aboutRole": "Pozisyon Hakkında",
+    "responsibilities": "Sorumluluklar",
+    "requirements": "Gereksinimler",
+    "applyNow": "Şimdi Başvur 🚀",
+    "backToResults": "← Sonuçlara Dön",
+    "fullTime": "Tam Zamanlı",
+    "notFound": "İş ilanı bulunamadı.",
+    "backToHome": "Ana Sayfaya Dön",
+    "save": "Kaydet",
+    "unsave": "Kaldır"
+  },
+  "login": {
+    "title": "JobLinker'a Giriş Yap",
+    "email": "E-posta",
+    "password": "Şifre",
+    "forgotPassword": "Şifremi Unuttum?",
+    "loginButton": "Giriş Yap",
+    "noAccount": "Hesabın yok mu?",
+    "register": "Kayıt Ol",
+    "emailError": "Lütfen geçerli bir e-posta adresi girin.",
+    "passwordError": "Şifre en az 6 karakter olmalıdır."
+  },
+  "register": {
+    "title": "Hesap Oluştur",
+    "email": "E-posta",
+    "password": "Şifre",
+    "passwordHint": "En az 6 karakter olmalıdır.",
+    "registerButton": "Kayıt Ol",
+    "hasAccount": "Zaten hesabın var mı?",
+    "login": "Giriş Yap",
+    "emailError": "Lütfen geçerli bir e-posta adresi girin.",
+    "passwordError": "Şifre en az 6 karakter olmalıdır."
+  },
+  "forgotPassword": {
+    "title": "Şifremi Unuttum",
+    "subtitle": "E-postanı gir, sana bir sıfırlama kodu gönderelim.",
+    "emailLabel": "E-posta Adresi",
+    "sendCode": "Sıfırlama Kodu Gönder",
+    "sending": "Gönderiliyor...",
+    "checkEmail": "E-postanı Kontrol Et",
+    "codeSentTo": "Doğrulama kodu gönderildi:",
+    "codeLabel": "Doğrulama Kodu",
+    "codePlaceholder": "E-postadaki kodu girin",
+    "verifyCode": "Kodu Doğrula",
+    "differentEmail": "← Farklı e-posta kullan",
+    "newPassword": "Yeni Şifre Belirle",
+    "newPasswordSubtitle": "Güçlü bir yeni şifre seçin.",
+    "newPasswordLabel": "Yeni Şifre",
+    "confirmPasswordLabel": "Şifreyi Onayla",
+    "resetButton": "Şifreyi Sıfırla",
+    "successTitle": "Şifre Sıfırlandı!",
+    "successMessage": "Şifreniz başarıyla değiştirildi. Artık giriş yapabilirsiniz.",
+    "goToLogin": "Giriş Sayfasına Git",
+    "backToLogin": "Şifreni hatırladın mı?",
+    "backToLoginLink": "Giriş Sayfasına Dön",
+    "codeError": "Lütfen doğrulama kodunu eksiksiz girin.",
+    "passwordError": "Şifre en az 6 karakter olmalıdır.",
+    "matchError": "Şifreler eşleşmiyor."
+  },
+  "savedJobs": {
+    "title": "💼 Kayıtlı İşler",
+    "loginRequired": "Giriş Gerekli",
+    "loginMessage": "Kayıtlı işlerinizi görmek için giriş yapmanız gerekiyor.",
+    "goToLogin": "Giriş Yap",
+    "noSaved": "Henüz kayıtlı iş ilanın yok.",
+    "searchJobs": "İş Ara"
+  }
+}

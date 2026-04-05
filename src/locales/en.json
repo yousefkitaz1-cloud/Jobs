@@ -1,0 +1,98 @@
+{
+  "navbar": {
+    "home": "Home",
+    "savedJobs": "Saved Jobs",
+    "login": "Login",
+    "profile": "Profile"
+  },
+  "home": {
+    "title": "Find Your Dream Job",
+    "subtitle": "Search thousands of jobs from LinkedIn, Indeed, and more — all in one place.",
+    "jobTitle": "Job Title",
+    "jobTitlePlaceholder": "e.g. Frontend Developer",
+    "location": "Location",
+    "searchButton": "Search Jobs",
+    "popularSearches": "Popular searches:",
+    "allLocations": "All Locations",
+    "stats": {
+      "jobs": "Jobs Listed",
+      "companies": "Companies",
+      "platforms": "Job Platforms"
+    }
+  },
+  "search": {
+    "resultsFor": "Search Results for",
+    "jobsFound": "jobs found",
+    "noResults": "No jobs found for",
+    "backToSearch": "Back to Search",
+    "salaryNotSpecified": "Salary not specified"
+  },
+  "jobDetail": {
+    "aboutRole": "About the Role",
+    "responsibilities": "Responsibilities",
+    "requirements": "Requirements",
+    "applyNow": "Apply Now 🚀",
+    "backToResults": "← Back to Results",
+    "fullTime": "Full Time",
+    "notFound": "Job not found.",
+    "backToHome": "Back to Home",
+    "save": "Save",
+    "unsave": "Unsave"
+  },
+  "login": {
+    "title": "Login to JobLinker",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot Password?",
+    "loginButton": "Login",
+    "noAccount": "Don't have an account?",
+    "register": "Register",
+    "emailError": "Please enter a valid email address.",
+    "passwordError": "Password must be at least 6 characters."
+  },
+  "register": {
+    "title": "Create an Account",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "Must be at least 6 characters.",
+    "registerButton": "Register",
+    "hasAccount": "Already have an account?",
+    "login": "Login",
+    "emailError": "Please enter a valid email address.",
+    "passwordError": "Password must be at least 6 characters."
+  },
+  "forgotPassword": {
+    "title": "Forgot Password",
+    "subtitle": "Enter your email and we'll send you a reset code.",
+    "emailLabel": "Email Address",
+    "sendCode": "Send Reset Code",
+    "sending": "Sending...",
+    "checkEmail": "Check Your Email",
+    "codeSentTo": "We sent a verification code to",
+    "codeLabel": "Verification Code",
+    "codePlaceholder": "Enter code from email",
+    "verifyCode": "Verify Code",
+    "differentEmail": "← Use a different email",
+    "newPassword": "Set New Password",
+    "newPasswordSubtitle": "Choose a strong new password.",
+    "newPasswordLabel": "New Password",
+    "confirmPasswordLabel": "Confirm Password",
+    "resetButton": "Reset Password",
+    "successTitle": "Password Reset!",
+    "successMessage": "Your password has been successfully changed. You can now log in.",
+    "goToLogin": "Go to Login",
+    "backToLogin": "Remember your password?",
+    "backToLoginLink": "Back to Login",
+    "codeError": "Please enter the full verification code.",
+    "passwordError": "Password must be at least 6 characters.",
+    "matchError": "Passwords do not match."
+  },
+  "savedJobs": {
+    "title": "💼 Saved Jobs",
+    "loginRequired": "Login Required",
+    "loginMessage": "You need to be logged in to view your saved jobs.",
+    "goToLogin": "Go to Login",
+    "noSaved": "You haven't saved any jobs yet.",
+    "searchJobs": "Search Jobs"
+  }
+}

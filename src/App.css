@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f0f13 !important;
+  color: #e2e8f0;
+}
+
+.job-card {
+  background-color: #1a1a2e !important;
+  color: white !important;
+}
+
+.job-card h3 {
+  color: white !important;
+}
+
+.job-card p {
+  color: #9ca3af !important;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #1a1a2e; }
+::-webkit-scrollbar-thumb { background: #3b82f6; border-radius: 10px; }
